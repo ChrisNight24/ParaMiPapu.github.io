@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mensaje 💌</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="mensaje">
+   <button class="music-btn" onclick="toggleMusic()">🎵</button>
+
+<audio id="musica" loop>
+    <source src="music.mp3" type="audio/mpeg">
+</audio>
+<script>
+const musica = document.getElementById("musica");
+musica.volume = 0.3;
+
+if (localStorage.getItem("music") === "on") {
+    musica.play();
+    document.querySelector(".music-btn").classList.add("playing");
+}
+
+function toggleMusic() {
+    if (musica.paused) {
+        musica.play();
+        localStorage.setItem("music", "on");
+        document.querySelector(".music-btn").classList.add("playing");
+    } else {
+        musica.pause();
+        localStorage.setItem("music", "off");
+        document.querySelector(".music-btn").classList.remove("playing");
+    }
+}
+</script>
+
+
+    <div class="card">
+        <h1>Querido Andres(Mi papu)</h1>
+        <p>
+            La verdad no soy muy bueno escribiendo cartas, pero contigo si queria intentarlo jsjsjs <br>
+            aunque no lo diga siempre...tu eres una de las personas mas importantes para mi❤<br>
+        </p>
+        <hr>
+        <p>
+            Yo admiro muchisimo como dibujas, aveces veo tus dibujos y me pregunto: Como este papu puede ser tan bueno? <br>
+            y me da demasiado orgullo decir que ese artista...es mi mejor amigo🥺❤<br>
+            me encanta demasiado cuando hacemos colaboraciones (aunque yo tarde XDDD)pero gracias por tener paciencia conmigo💆🏻‍♂️<br>
+            igual me encanta hablar contigo de cualquier cosa, incluso de lo mas random jsjsjs
+        </p>
+        <hr>
+        <p>
+            Gracias por confiar en mi y contarme tus problemas. Talvez no siempre tenga las mejores respuestas,<br>
+            pero siempre voy a estar para escucharte, apoyarte y hacerte reir cuando lo necesites ;D💖💝
+        </p>
+        <hr>
+        <p>
+            En este SanValentin no es solo de parejas, tambien es de las personas que te hacen la vida mas bonita. <br>
+            Y tu papu, haces mis dias mas divertidos, graciosos y hasta especiales :3✨
+        </p>
+        <hr>
+        <p>
+            Te quiero mucho, NUNCA lo olvides. Gracias por por tu amistad y espero que sigamos siendo mejores amigos✨✨✨<br>
+            <br>
+            Con cariño: Tu Femboy (Chrisper💖)
+        </p>
+        <button onclick="location.href='imagen.html'">
+            Siguiente 💖
+        </button>
+    </div>
+
+<img src="img/wa.png" class="corner left">
+<img src="img/wi.png" class="corner right">
+
+
+</body>
+</html>

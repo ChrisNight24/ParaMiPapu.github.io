@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Para ti papu ^^💖</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="inicio">
+    
+   
+<audio id="musica" loop>
+    <source src="music.mp3" type="audio/mpeg">
+</audio>
+<script>
+const musica = document.getElementById("musica");
+musica.volume = 0.3;
+
+
+if (localStorage.getItem("music") === "on") {
+    musica.play();
+    document.querySelector(".music-btn").classList.add("playing");
+}
+
+function toggleMusic() {
+    if (musica.paused) {
+        musica.play();
+        localStorage.setItem("music", "on");
+        document.querySelector(".music-btn").classList.add("playing");
+    } else {
+        musica.pause();
+        localStorage.setItem("music", "off");
+        document.querySelector(".music-btn").classList.remove("playing");
+    }
+}
+</script>
+
+
+
+
+    <div class="card">
+        <h1>Hola papuuuu💖</h1>
+        <p>Feliz San Valentin jijijija</p>
+        <p>Picale al boton papuuu🗣</p>
+        <button onclick="location.href='mensaje.html'">
+            💕Oh si oh si💕
+        </button>
+    </div>
+    
+
+
+<img src="img/wa.png" class="corner left">
+<img src="img/wi.png" class="corner right">
+
+
+
+
+</body>
+</html>
